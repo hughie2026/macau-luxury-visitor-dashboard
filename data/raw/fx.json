@@ -2,154 +2,154 @@
   "base": "HKD",
   "currencies": {
     "AUD": {
-      "change_1y_pct": -1.6,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 5.088541
+      "change_1y_pct": -2.22,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 5.091131
     },
     "BRL": {
-      "change_1y_pct": -1.9,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 1.380034
+      "change_1y_pct": -0.4,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 1.386616
     },
     "CAD": {
-      "change_1y_pct": -3.42,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 5.457622
+      "change_1y_pct": -4.01,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 5.449591
     },
     "CHF": {
-      "change_1y_pct": -7.64,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 9.057151
+      "change_1y_pct": -8.34,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 9.048136
     },
     "CNY": {
-      "change_1y_pct": 5.68,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 1.168183
+      "change_1y_pct": 5.64,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 1.169194
     },
     "DKK": {
-      "change_1y_pct": -8.4,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 1.120285
+      "change_1y_pct": -8.78,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 1.119445
     },
     "EUR": {
-      "change_1y_pct": -8.33,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 8.375209
+      "change_1y_pct": -8.72,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 8.368201
     },
     "GBP": {
-      "change_1y_pct": -4.15,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 10.016728
+      "change_1y_pct": -4.76,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 10.0018
     },
     "IDR": {
-      "change_1y_pct": -8.33,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
+      "change_1y_pct": -8.2,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
       "hkd_per_unit": 0.000425
     },
     "ILS": {
-      "change_1y_pct": -3.73,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 2.338033
+      "change_1y_pct": -2.62,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 2.368714
     },
     "INR": {
-      "change_1y_pct": -2.7,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.084425
+      "change_1y_pct": -2.81,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.084411
     },
     "JPY": {
-      "change_1y_pct": -2.01,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.048454
+      "change_1y_pct": -2.81,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.04845
     },
     "KRW": {
-      "change_1y_pct": 11.36,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.005851
+      "change_1y_pct": 11.46,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.005854
     },
     "MXN": {
-      "change_1y_pct": -9.49,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.391099
+      "change_1y_pct": -9.8,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.390976
     },
     "MYR": {
-      "change_1y_pct": -1.64,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 1.876278
+      "change_1y_pct": -1.8,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 1.879417
     },
     "NOK": {
-      "change_1y_pct": 2.71,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.789391
+      "change_1y_pct": 1.8,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.78765
     },
     "NZD": {
-      "change_1y_pct": -6.43,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 4.214785
+      "change_1y_pct": -7.25,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 4.21159
     },
     "PHP": {
-      "change_1y_pct": -7.92,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.121982
+      "change_1y_pct": -7.73,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.122006
     },
     "PLN": {
-      "change_1y_pct": -12.88,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 1.88886
+      "change_1y_pct": -12.84,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 1.888004
     },
     "SEK": {
-      "change_1y_pct": -11.59,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.744048
+      "change_1y_pct": -12.0,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.745601
     },
     "SGD": {
-      "change_1y_pct": -0.16,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 6.021195
+      "change_1y_pct": -0.45,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 6.023008
     },
     "THB": {
-      "change_1y_pct": -7.99,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.229774
+      "change_1y_pct": -7.92,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.230234
     },
     "TRY": {
-      "change_1y_pct": -16.22,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.152235
+      "change_1y_pct": -16.14,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.152288
     },
     "USD": {
-      "change_1y_pct": 0.71,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 7.834535
+      "change_1y_pct": 0.75,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 7.836991
     },
     "ZAR": {
-      "change_1y_pct": -5.86,
-      "compare_date": "2025-12-22",
-      "date": "2026-12-22",
-      "hkd_per_unit": 0.4385
+      "change_1y_pct": -5.77,
+      "compare_date": "2025-12-23",
+      "date": "2026-12-23",
+      "hkd_per_unit": 0.440626
     }
   }
 }
